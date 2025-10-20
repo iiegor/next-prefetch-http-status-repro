@@ -2,10 +2,13 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <div>
-      <Link href="/example">
-        Example
-      </Link>
-    </div>
+    <ul>
+      <li>
+        <Link href="/isr">ISR</Link>
+      </li>
+      <li>
+        <Link href="/ssg">SSG</Link>
+      </li>
+    </ul>
   );
 }
